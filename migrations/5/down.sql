@@ -1,0 +1,2 @@
+
+ALTER TABLE tabs DROP COLUMN user_id;

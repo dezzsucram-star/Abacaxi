@@ -1,0 +1,2 @@
+
+ALTER TABLE tabs ADD COLUMN user_id TEXT;
